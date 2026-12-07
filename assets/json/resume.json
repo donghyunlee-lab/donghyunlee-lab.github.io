@@ -136,7 +136,7 @@
       "institution": "Korea Advanced Institute of Science and Technology (KAIST), College of Business",
       "location": "Daejeon, South Korea",
       "url": "",
-      "area": "Graduate School of Technology and Innovation Management",
+      "area": "Graduate School of Innovation and Technology Management",
       "studyType": "Master of Engineering",
       "startDate": "2009-09",
       "endDate": "2011-08",
@@ -147,7 +147,7 @@
       "institution": "Korea Advanced Institute of Science and Technology (KAIST), College of Business",
       "location": "Daejeon, South Korea",
       "url": "",
-      "area": "Graduate School of Technology and Innovation Management",
+      "area": "Graduate School of Innovation and Technology Management",
       "studyType": "Ph.D. in Engineering",
       "startDate": "2012-02",
       "endDate": "2016-08",
@@ -213,8 +213,15 @@
   ],
   "publications": [
     {
+      "name": "Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: A process equation with an xLSTM correction",
+      "publisher": "Ecological Informatics, in press (accepted Nov. 26, 2026)",
+      "releaseDate": "2026",
+      "url": "",
+      "summary": "D. Lee* (2026)."
+    },
+    {
       "name": "Uncovering reliability blind spots in transportation AI: An edge-case-based validation approach for transportation systems",
-      "publisher": "Scientific Reports, in press (published online Aug. 1, 2026)",
+      "publisher": "Scientific Reports, 16(1), 35790",
       "releaseDate": "2026",
       "url": "https://doi.org/10.1038/s41598-026-62679-w",
       "summary": "J. Y. Kim, D. Lee* (2026)."
