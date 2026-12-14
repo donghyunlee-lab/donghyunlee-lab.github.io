@@ -43,9 +43,11 @@ announcements:
       </div>
     </li>
   </ol>
-  <div class="home-cta">
-    <a class="btn btn-primary home-cta-primary" href="{{ '/research/' | relative_url }}">Explore Research</a>
-    <a class="btn btn-outline-primary" href="{{ '/publications/' | relative_url }}">Publications</a>
-    <a class="btn btn-outline-primary" href="#join-us">Join Us</a>
-  </div>
+  <nav class="home-cta" aria-label="Primary actions">
+    <a class="home-cta-primary" href="{{ '/research/' | relative_url }}">Explore Research <span class="cta-arrow" aria-hidden="true">→</span></a>
+    <span class="home-cta-links">
+      <a class="home-cta-link" href="{{ '/publications/' | relative_url }}">Publications <span class="cta-arrow" aria-hidden="true">→</span></a>
+      <a class="home-cta-link home-cta-link--down" href="#join-us">Join Us <span class="cta-arrow" aria-hidden="true">↓</span></a>
+    </span>
+  </nav>
 </div>
