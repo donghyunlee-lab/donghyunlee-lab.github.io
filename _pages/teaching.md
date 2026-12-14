@@ -26,7 +26,7 @@ nav_order: 6
 
 ---
 
-- **[Python Coding Tests](https://donghyunlee.kr/practice/en/coding-tests/)**
+- **[Python Coding Tests](https://donghyunlee.kr/practice/en/)**
   Python coding test problems you solve in the browser, with nothing to install. You complete one function, and it is graded on the visible examples and on hidden tests. There is a new problem each day and a timed mock exam. No sign-up: your code and progress stay in your browser.
 
 <br>
