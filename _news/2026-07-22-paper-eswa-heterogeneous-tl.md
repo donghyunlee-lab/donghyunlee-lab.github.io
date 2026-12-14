@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📜 [Paper] Heterogeneous Transfer Learning for Infectious Disease Forecasting published in ESWA (IF=9.4, Top 5%)
+title: Heterogeneous Transfer Learning for Infectious Disease Forecasting published in ESWA (IF=9.4, Top 5%)
 date: 2026-07-22 09:00:00
 inline: false
+category: Paper
 ---
 
 🎉 Our paper, "Heterogeneous transfer learning for robust infectious disease forecasting: A data-centric approach," has been published in **Expert Systems with Applications (SCIE, IF = 9.4, JCR Top 5.0%)**, Vol. 332, 133728.

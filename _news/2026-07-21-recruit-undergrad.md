@@ -1,9 +1,11 @@
 ---
 layout: post
-title: 📢 [Recruiting] Undergraduate Research Students (Up to 2, Apply by July 31)
+title: Undergraduate Research Students (Up to 2, Apply by July 31)
 date: 2026-07-21 00:00:00
 img: assets/img/posts/poster_2026-07-21.png
 inline: false
+category: Recruiting
+img_fit: contain
 ---
 
 #### Now Recruiting: Undergraduate Research Students

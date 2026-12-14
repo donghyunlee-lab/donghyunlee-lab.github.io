@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📢 [News] Welcome New Member & Recruitment Update
+title: Welcome New Member & Recruitment Update
 date: 2025-12-23 09:00:00
 inline: false
+category: News
 ---
 
 We are pleased to welcome a new **Undergraduate Researcher** to our lab!

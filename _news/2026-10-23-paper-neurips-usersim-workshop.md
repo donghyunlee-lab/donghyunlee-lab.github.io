@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📜 [Paper] LLM User Simulator Audit Accepted at the NeurIPS 2026 UserSim Workshop (Non-archival)
+title: LLM User Simulator Audit Accepted at the NeurIPS 2026 UserSim Workshop (Non-archival)
 date: 2026-10-23 00:00:00
 inline: false
+category: Paper
 ---
 
 🎉 Our paper, "From Next-Action Fidelity to Rollout Validity: A Human-Grounded Audit of LLM User Simulators in Repeated Social Interaction," has been accepted at the **NeurIPS 2026 Workshop on Grounded User Simulation for Model Evaluation and Training (UserSim)**. All three reviewers recommended acceptance.

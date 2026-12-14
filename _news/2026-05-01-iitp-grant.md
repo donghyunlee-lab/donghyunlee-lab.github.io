@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 🎉 [Grant] Selected as Lead PI for IITP National Project on Physics-AI Disaster Response
+title: Selected as Lead PI for IITP National Project on Physics-AI Disaster Response
 date: 2026-05-01 09:00:00
 inline: false
+category: Grant
 ---
 
 We are thrilled to announce that our lab has been selected as the **Lead Principal Investigator of the organizing institution** for a major national project funded by the **Institute of Information & Communications Technology Planning & Evaluation (IITP)**! 🎊

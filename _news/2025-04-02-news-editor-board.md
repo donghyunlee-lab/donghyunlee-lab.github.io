@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📰 [News] Appointed to the Editorial Review Board of Journal of Innovation & Knowledge
+title: Appointed to the Editorial Review Board of Journal of Innovation & Knowledge
 date: 2025-04-02 10:00:00
 inline: false
+category: News
 ---
 
 I am honored to have been selected for the Editorial Review Board of the **Journal of Innovation & Knowledge**, an SSCI journal in management.

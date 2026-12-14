@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📢 [News] Welcome New Members & Recruitment Update
+title: Welcome New Members & Recruitment Update
 date: 2026-08-18 00:00:00
 inline: false
+category: News
 ---
 
 We are pleased to welcome four new **Undergraduate Researchers** to our lab!

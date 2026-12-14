@@ -3,6 +3,8 @@ layout: about
 title: Home
 permalink: /
 subtitle: <b>Trustworthy AI for High-Stakes Forecasting and Simulation</b><br>Social Science & AI at HUFS · Seoul, South Korea
+selected_papers: true
+join_us: true
 social: true
 announcements:
   enabled: true
@@ -42,10 +44,9 @@ announcements:
       </div>
     </li>
   </ol>
+  <div class="home-cta">
+    <a class="btn btn-primary home-cta-primary" href="{{ '/research/' | relative_url }}">Explore Research</a>
+    <a class="btn btn-outline-primary" href="{{ '/publications/' | relative_url }}">Publications</a>
+    <a class="btn btn-outline-primary" href="#join-us">Join Us</a>
+  </div>
 </div>
-
----
-
-We welcome motivated **Master's and Ph.D. students** and interdisciplinary collaborations. Read our **[alumnus interview with Sangwon Chae of NH Bank](https://blog.naver.com/tukorea_official/222191800108)**.
-
-Contact Prof. Lee at **donghyun.lee [at] hufs.ac.kr**.

@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📢 [Recruiting] Now Recruiting Undergraduate and Graduate Students
+title: Now Recruiting Undergraduate and Graduate Students
 date: 2025-11-10 09:00:00
 inline: false
+category: Recruiting
 ---
 
 #### Now Recruiting: Undergraduate and Graduate Students

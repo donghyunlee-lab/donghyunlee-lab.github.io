@@ -37,12 +37,19 @@ nav_order: 5
     </div>
   {% endfor %}
   {% for item in news_photos %}
+    {% assign img_class = "card-img-top gallery-img" %}
+    {% if item.img_fit == "contain" %}
+      {% assign img_class = "card-img-top gallery-img gallery-img-contain" %}
+    {% endif %}
     <div class="col-sm-6 col-lg-4 mb-4">
       <a href="{{ item.url | relative_url }}" class="text-decoration-none">
-        <div class="card h-100 z-depth-1 gallery-card">
-          {% include figure.liquid loading="lazy" path=item.img class="card-img-top gallery-img" alt="" %}
+        <div class="card h-100 z-depth-1 gallery-card"{% if item.img_pos %} style="--gallery-img-pos: {{ item.img_pos }}"{% endif %}>
+          {% include figure.liquid loading="lazy" path=item.img class=img_class alt="" %}
           <div class="card-body p-3">
-            <h3 class="h6 card-title mb-1">{{ item.title | emojify }}</h3>
+            {% if item.category %}
+              <span class="badge lab-tag news-cat mb-2">{{ item.category }}</span>
+            {% endif %}
+            <h3 class="h6 card-title mb-1">{{ item.title }}</h3>
             <p class="card-text text-muted small mb-0">{{ item.date | date: '%b %d, %Y' }}</p>
           </div>
         </div>

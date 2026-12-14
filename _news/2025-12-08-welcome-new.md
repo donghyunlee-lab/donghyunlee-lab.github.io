@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 👏 [News] Welcome New Undergraduate Researchers!
+title: Welcome New Undergraduate Researchers!
 date: 2025-12-07 00:00:00
 inline: false
+category: News
 ---
 
 We are excited to welcome two new **Undergraduate Researchers** to our lab!

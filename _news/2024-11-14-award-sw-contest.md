@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 🏆 [Award] Encouragement Award at TUK SW Competition (Hyeongseo Jeon)
+title: Encouragement Award at TUK SW Competition (Hyeongseo Jeon)
 date: 2024-11-14 09:00:00
 inline: false
+category: Award
 ---
 
 Congratulations to undergraduate researcher **Hyeongseo Jeon** for winning the **Encouragement Award** at the Tech University of Korea SW Competition!

@@ -7,35 +7,35 @@ nav: true
 nav_order: 6
 ---
 
-## 💻 Online Courses (KOCW)
+## Practice Site {#practice-site}
 
 ---
 
-- **[Python Programming](http://kocw.net/home/cview.do?cid=3aeee0aa8ad8e840)**
-  Python fundamentals for data analysis: variables, operators, conditionals, loops, functions, NumPy, and Pandas.
-- **[Python Programming 2](http://www.kocw.net/home/search/kemView.do?kemId=1368521)**
-  Object-oriented programming and core Python concepts.
-- **[R Programming (Big Data Analysis)](http://www.kocw.net/home/search/kemView.do?kemId=1335286)**
-  R for data analysis: preprocessing, visualization, descriptive statistics, and regression.
-- **[JAVA Programming (Fundamentals of Programming)](http://www.kocw.net/home/search/kemView.do?kemId=1351017)**
-  Core programming concepts in Java, with an introduction to object-oriented programming.
-
-<br>
-
-## ⌨️ Practice Site {#practice-site}
-
----
-
-- **[Python Coding Tests](https://donghyunlee.kr/practice/en/)**
+- **[Python Coding Tests](https://donghyunlee.kr/practice/en/)** <span class="badge lab-tag ml-1">Browser-Graded</span>
   Python coding test problems you solve in the browser, with nothing to install. You complete one function, and it is graded on the visible examples and on hidden tests. There is a new problem each day and a timed mock exam. No sign-up: your code and progress stay in your browser.
 
 <br>
 
-## 🏫 University Courses
+## Online Courses (KOCW)
 
 ---
 
-### Hankuk University of Foreign Studies, Seoul, South Korea (2025 - )
+- **[Python Programming](http://kocw.net/home/cview.do?cid=3aeee0aa8ad8e840)** <span class="badge lab-tag ml-1">KOCW</span>
+  Python fundamentals for data analysis: variables, operators, conditionals, loops, functions, NumPy, and Pandas.
+- **[Python Programming 2](http://www.kocw.net/home/search/kemView.do?kemId=1368521)** <span class="badge lab-tag ml-1">KOCW</span>
+  Object-oriented programming and core Python concepts.
+- **[R Programming (Big Data Analysis)](http://www.kocw.net/home/search/kemView.do?kemId=1335286)** <span class="badge lab-tag ml-1">KOCW</span>
+  R for data analysis: preprocessing, visualization, descriptive statistics, and regression.
+- **[JAVA Programming (Fundamentals of Programming)](http://www.kocw.net/home/search/kemView.do?kemId=1351017)** <span class="badge lab-tag ml-1">KOCW</span>
+  Core programming concepts in Java, with an introduction to object-oriented programming.
+
+<br>
+
+## University Courses
+
+---
+
+### Hankuk University of Foreign Studies, Seoul, South Korea (2025 – Present)
 
 #### 2026 Fall
 
@@ -142,7 +142,59 @@ nav_order: 6
 
 ---
 
-### Tech University of Korea, Siheung-si, South Korea (2017 - 2024)
+### Tech University of Korea, Siheung-si, South Korea (2017 – 2024)
+
+<div class="teaching-summary-wrap">
+  <table class="teaching-summary-table">
+    <thead>
+      <tr>
+        <th scope="col">Course</th>
+        <th scope="col">Core Focus</th>
+        <th scope="col">Terms Taught</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Big Data Analysis</strong> <code>AEB43017</code></td>
+        <td>R programming, statistics, preprocessing, visualization, and regression</td>
+        <td>Spring 2018 – 2024 (7 terms)</td>
+      </tr>
+      <tr>
+        <td><strong>Fundamentals of Programming</strong> <code>AEB13018</code></td>
+        <td>Core programming concepts and object-oriented techniques with Java</td>
+        <td>Spring 2017 – 2024 (8 terms)</td>
+      </tr>
+      <tr>
+        <td><strong>Programming and Data Analysis</strong> <code>AEB21022</code></td>
+        <td>Python programming, classes, modules, and data preprocessing</td>
+        <td>Fall 2021 – 2023 (3 terms)</td>
+      </tr>
+      <tr>
+        <td><strong>Advanced IT Service Techniques</strong> <code>AEB33017</code></td>
+        <td>Machine learning and deep learning applications with Python</td>
+        <td>Fall 2017 – 2021 (5 terms)</td>
+      </tr>
+      <tr>
+        <td><strong>Management Capstone Design (Planning, 1 &amp; 2)</strong> <code>AEB34002 / AEB44011 / AEB34013</code></td>
+        <td>Undergraduate graduation research planning and capstone methodology</td>
+        <td>2018 – 2024 (13 offerings)</td>
+      </tr>
+      <tr>
+        <td><strong>Understanding Programming / Corporate Data Analysis</strong> <code>AEB23017 / AEB33013</code></td>
+        <td>Foundational R programming and empirical corporate data analysis</td>
+        <td>Spring 2017, Fall 2017 – 2019</td>
+      </tr>
+      <tr>
+        <td><strong>Graduate Courses (MIS &amp; Technology Management)</strong> <code>BIM61019 / BIM60001</code></td>
+        <td>Information strategy, management innovation, and new technology management</td>
+        <td>Fall 2017 – 2019 (3 terms)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<details class="teaching-archive" markdown="1">
+<summary>View full semester-by-semester archive (15 semesters, 2017–2024)</summary>
 
 #### 2024 Spring
 
@@ -314,3 +366,5 @@ nav_order: 6
   Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
 - **[AEB33013] Corporate Data Analysis**
   Empirical analysis of corporate data using R and statistical methods.
+
+</details>

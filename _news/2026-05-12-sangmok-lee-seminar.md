@@ -1,9 +1,10 @@
 ---
 layout: post
-title: 💡 [Seminar] Sangmok Lee (CJ Entertainment) on the Role of Data Analysts in the AI Era
+title: Sangmok Lee (CJ Entertainment) on the Role of Data Analysts in the AI Era
 date: 2026-05-12 09:00:00
 img: assets/img/posts/post_2026_05_12.jpg
 inline: false
+category: Seminar
 ---
 
 **Sangmok Lee**, an alumnus of the **Donghyun Lee AI Group** and currently a Data Analyst at **CJ Entertainment**, visited the university to give a special seminar for our students.

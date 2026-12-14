@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📢 [News] Prof. Donghyun Lee Appointed as KEPAS AI & Digital Committee Chair and K-SDGs Pre-Review Committee Member
+title: Prof. Donghyun Lee Appointed as KEPAS AI & Digital Committee Chair and K-SDGs Pre-Review Committee Member
 date: 2026-09-18 00:00:00
 inline: false
+category: News
 ---
 
 We are pleased to announce two new appointments for **Professor Donghyun Lee**.

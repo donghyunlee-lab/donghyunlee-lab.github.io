@@ -1,9 +1,10 @@
 ---
 layout: post
-title: 🎉 [Event] 2025 Lab Homecoming Day
+title: 2025 Lab Homecoming Day
 date: 2025-11-27 18:00:00
-img: assets/img/posts/post_2025-11-27.png
+img: assets/img/posts/post_2025-11-27.jpg
 inline: false
+category: Event
 ---
 
 On November 27th, we spent a memorable evening celebrating our **2025 Lab Homecoming Day**.
@@ -12,4 +13,4 @@ It was a heartwarming reunion, welcoming our **alumni** back to where their jour
 
 We are deeply grateful to everyone who took the time to visit. It was a joy to see our lab community together again.
 
-{% include figure.liquid loading="eager" path="assets/img/posts/post_2025-11-27.png" title="2025 Lab Homecoming Day" class="img-fluid rounded z-depth-1" zoomable=true %}
+{% include figure.liquid loading="eager" path="assets/img/posts/post_2025-11-27.jpg" title="2025 Lab Homecoming Day" class="img-fluid rounded z-depth-1" zoomable=true %}

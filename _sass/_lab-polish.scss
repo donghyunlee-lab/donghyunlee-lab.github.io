@@ -38,15 +38,75 @@ html[data-theme="dark"] .pagination .page-item.active .page-link {
   color: var(--global-bg-color);
 }
 
-// Headings that were moved to the right level (h2/h3) keep their old look through
-// .h3/.h4/... classes. MDB draws heading elements at weight 300, Bootstrap's classes
-// at 500, so match the elements. .font-weight-bold (!important) still wins.
+// Typography density (P2-1): crisp 400 body weight and 500 headings (Roboto 400/500/700).
+// Preserve light/bold contrast on the "Donghyun Lee ΛI Group" wordmark.
+body {
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+body.sticky-bottom-footer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#main-content {
+  flex: 1 0 auto;
+  width: 100%;
+
+  &:focus {
+    outline: none;
+  }
+}
+
+// Accessible skip-to-content link (visible on keyboard focus)
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  transition: none !important;
+
+  &:focus,
+  &:focus-visible {
+    position: fixed;
+    left: 1rem;
+    top: 0.75rem;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    padding: 0.6rem 1rem;
+    z-index: 2000;
+    background-color: var(--global-theme-color);
+    color: var(--global-bg-color) !important;
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
+  }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
 .h1,
 .h2,
 .h3,
 .h4,
 .h5,
 .h6 {
+  font-weight: 500;
+}
+
+.post-title:has(.group-mark),
+.navbar-brand:has(.group-mark) {
   font-weight: 300;
 }
 
@@ -134,13 +194,40 @@ html[data-theme="dark"] .pagination .page-item.active .page-link {
   .gallery-img {
     aspect-ratio: 4 / 3;
     object-fit: cover;
+    object-position: var(--gallery-img-pos, 50% 50%);
     width: 100%;
+  }
+
+  .gallery-img-contain {
+    object-fit: contain;
+    object-position: center;
+    padding: 0.75rem;
+    background-color: #f4f6f9;
+    border-bottom: 1px solid var(--global-divider-color);
   }
 
   .card-title {
     color: var(--global-text-color);
     font-size: 0.95rem;
     line-height: 1.35;
+  }
+}
+
+html[data-theme="dark"] .gallery-card .gallery-img-contain {
+  background-color: #25282e;
+}
+
+// Members: clean border framing on the top group visual
+.members-group-intro {
+  .members-group-photo {
+    border: 1px solid var(--global-divider-color);
+    box-shadow: none !important;
+  }
+
+  .caption {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+    margin-top: 0.6rem;
   }
 }
 
@@ -261,15 +348,27 @@ html[data-theme="dark"] .pagination .page-item.active .page-link {
   }
 }
 
-// Phones: the fixed footer took two lines of the screen on every page; let it sit
-// at the end of the page instead.
-@media (max-width: 575.98px) {
-  footer.fixed-bottom {
-    position: static;
+// Static sticky-bottom footer (footer_fixed: false)
+footer.sticky-bottom {
+  background-color: var(--global-bg-color);
+  border-top: 1px solid var(--global-divider-color);
+  padding: 1.5rem 0;
+  font-size: 0.85rem;
+
+  .container {
+    color: var(--global-text-color-light);
+    text-align: center;
   }
 
-  body {
-    padding-bottom: 0;
+  a {
+    color: var(--global-theme-color);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+
+    &:hover,
+    &:focus {
+      color: var(--global-hover-color);
+    }
   }
 }
 
@@ -348,9 +447,11 @@ html[data-theme="dark"] .btn.btn-outline-dark {
   }
 }
 
-// Card text at the body weight (MDB sets 400, body is 300)
-.post .card-body {
-  font-weight: 300;
+// Card text at the body weight (400)
+.post .card-body,
+.cv .card-text {
+  font-weight: 400 !important;
+  line-height: 1.6;
 }
 
 // Bootstrap's bluish .text-muted (#6c757d) -> the site grey
@@ -358,48 +459,96 @@ html[data-theme="dark"] .btn.btn-outline-dark {
   color: var(--global-text-color-light) !important;
 }
 
-// Navbar: opaque, so the open phone menu does not show the page through it
+// Navbar: opaque, vertically centered items across all viewports
 .navbar {
   opacity: 1;
+
+  .navbar-nav {
+    align-items: center;
+  }
+
+  .toggle-container {
+    display: flex;
+    align-items: center;
+  }
+}
+
+#light-toggle,
+#search-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  min-width: 36px;
+  padding: 0 0.35rem;
+  line-height: 1;
+}
+
+#light-toggle-system,
+#light-toggle-dark,
+#light-toggle-light {
+  padding: 0 !important;
+  line-height: 1;
+  font-size: 1.05rem;
 }
 
 @media (max-width: 991.98px) {
-  .navbar-toggler,
-  #light-toggle {
-    min-width: 44px;
-    min-height: 44px;
-  }
-
-  // "ctrl k" means nothing on a phone; keep the search icon only
+  // "ctrl k" means nothing on touch devices; keep the search icon only
   #search-toggle .nav-link {
     font-size: 0;
+    padding: 0 0.35rem;
 
     .ti {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
     }
   }
 }
 
-// Phones: bigger tap targets for small buttons, details toggles and footer links
-@media (max-width: 575.98px) {
-  .publications .links .btn {
-    padding: 0.6rem 0.9rem;
-    font-size: 0.8rem;
-    margin-bottom: 0.4rem;
+@media (max-width: 767.98px) {
+  .navbar-toggler,
+  #light-toggle,
+  #search-toggle {
+    min-width: 44px;
+    min-height: 44px;
   }
 
-  .post .btn-sm {
-    padding-top: 0.7rem;
-    padding-bottom: 0.7rem;
+  .navbar .navbar-nav {
+    align-items: flex-end;
+  }
+}
+
+// Phones: >= 44px tap targets for small buttons, details toggles and footer links
+@media (max-width: 575.98px) {
+  // Beat _base.scss selector specificity (.publications ol.bibliography li .links a.btn)
+  .publications ol.bibliography li .links a.btn {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.55rem 0.95rem;
+    font-size: 0.85rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .post .card .btn,
+  .post .btn-sm,
+  .home-cta .btn,
+  .cv-pdf-btn,
+  .bib-chip {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.55rem 1rem;
   }
 
   .post details > summary {
-    padding: 0.6rem 0;
+    padding: 0.65rem 0;
   }
 
   footer a {
     display: inline-block;
-    padding: 0.6rem 0.25rem;
+    padding: 0.55rem 0.25rem;
   }
 }
 
@@ -444,9 +593,28 @@ html[data-theme="dark"] .btn.btn-outline-dark {
   }
 }
 
-// Collapsed menu (phones, below 576px): open the People list inside the menu
-// instead of floating over Research, Publications, News and Teaching.
-@media (max-width: 575.98px) {
+// News category badge (replaces emoji + [Tag] prefixes)
+.badge.lab-tag.news-cat {
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  vertical-align: 0.08em;
+}
+
+.news td {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.news .badge.lab-tag.news-cat {
+  flex: 0 0 auto;
+  min-width: 5.5rem;
+  text-align: center;
+  margin-right: 0;
+}
+
+// Collapsed menu (below 768px with navbar-expand-md): open People inline
+@media (max-width: 767.98px) {
   // MDB pins .navbar .dropdown-menu to position: absolute with !important
   .navbar .navbar-collapse .dropdown-menu {
     position: static !important;
@@ -488,17 +656,27 @@ html[data-theme="dark"] .btn.btn-outline-dark {
   color: var(--global-text-color-light);
 }
 
-// Tablets and narrow windows (576-991px): the menu stays open at the top, as
-// before. Where it does not fit beside the logo (about 576-819px on pages other
-// than Home) it moves to a second row instead of being cut off, and the page
-// starts below the bar whatever its height.
-@media (min-width: 576px) and (max-width: 991.98px) {
+// Tablets (768-991px): keep navbar cleanly on one single row with the brand logo
+@media (min-width: 768px) and (max-width: 991.98px) {
   #navbar > .container {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
+    max-width: 100%;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 
-  #navbar .navbar-collapse {
-    flex-grow: 1;
+  #navbar .navbar-brand {
+    font-size: 1.02rem;
+    margin-right: 0.75rem;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  #navbar .navbar-nav .nav-link {
+    font-size: 0.875rem;
+    padding-left: 0.42rem;
+    padding-right: 0.42rem;
+    white-space: nowrap;
   }
 
   // --lab-nav-h is set from the bar's height by a script in header.liquid
@@ -516,6 +694,146 @@ html[data-theme="dark"] .btn.btn-outline-dark {
       scroll-margin-top: calc(var(--lab-nav-h, 56px) + 10px);
     }
   }
+}
+
+// CV page header & collapsible archive sections (/professor/)
+.cv-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.cv-pdf-btn {
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+  box-shadow: none !important;
+  font-size: 0.875rem !important;
+  font-weight: 500;
+  padding: 0.45rem 0.9rem;
+  white-space: nowrap;
+}
+
+.cv-more {
+  margin-top: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--global-divider-color);
+
+  > summary {
+    cursor: pointer;
+    color: var(--global-theme-color);
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.35rem 0;
+  }
+}
+
+.cv-section-link {
+  font-size: 0.9rem;
+}
+
+// Teaching page summary table & semester archive (/teaching/)
+.teaching-summary-wrap {
+  overflow-x: auto;
+  margin: 0.75rem 0 1rem;
+}
+
+.teaching-summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+
+  th,
+  td {
+    padding: 0.55rem 0.75rem;
+    border-bottom: 1px solid var(--global-divider-color);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    font-weight: 600;
+    color: var(--global-text-color-light);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+}
+
+.post article > details.teaching-archive,
+.teaching-archive {
+  margin: 0.75rem 0 1.5rem 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.25rem;
+  background-color: var(--global-card-bg-color);
+
+  > summary {
+    cursor: pointer;
+    color: var(--global-theme-color);
+    font-weight: 500;
+    font-size: 0.95rem;
+  }
+
+  h4 {
+    margin-top: 1.25rem;
+    font-size: 1rem;
+  }
+}
+
+// Publications quick filter chips (/publications/)
+.bib-filters-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.bib-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.bib-chip {
+  appearance: none;
+  border: 1px solid var(--global-divider-color);
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.3;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-theme-color);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+
+  &.active {
+    background-color: var(--global-theme-color);
+    border-color: var(--global-theme-color);
+    color: var(--global-bg-color);
+  }
+}
+
+.bib-count {
+  white-space: nowrap;
 }
 
 // Publications: JCR rank label after the journal and year
@@ -538,12 +856,14 @@ html[data-theme="dark"] .btn.btn-outline-dark {
     border-radius: 0.5rem;
     color: #fff;
     background-color: #183a68; // fallback and contrast reference
-    background-image: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.06) 0 1px, transparent 1px 28px),
-      repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.06) 0 1px, transparent 1px 28px), linear-gradient(135deg, #13294b 0%, #1f4e8c 100%);
+    // Use tinted rgba (non-zero saturation) and hex text/border colors so CSS minifiers
+    // never emit invalid hsla(0,0,100%,...) without % on saturation.
+    background-image: repeating-linear-gradient(0deg, rgba(216, 230, 248, 0.08) 0 1px, transparent 1px 28px),
+      repeating-linear-gradient(90deg, rgba(216, 230, 248, 0.08) 0 1px, transparent 1px 28px), linear-gradient(135deg, #13294b 0%, #1f4e8c 100%);
 
     a.rp-back {
       display: inline-block;
-      color: rgba(255, 255, 255, 0.9);
+      color: #e8eff8;
       font-size: 0.9rem;
       text-decoration: none;
 
@@ -559,7 +879,7 @@ html[data-theme="dark"] .btn.btn-outline-dark {
       color: #fff;
       margin: 1.25rem 0 0.6rem;
       padding: 0.15rem 0.6rem;
-      border: 1px solid rgba(255, 255, 255, 0.7);
+      border: 1px solid #a9bedb;
       border-radius: 1rem;
       font-size: 0.75rem;
       letter-spacing: 0.05em;
@@ -576,7 +896,7 @@ html[data-theme="dark"] .btn.btn-outline-dark {
     p.rp-full-title {
       max-width: 46rem;
       margin: 0;
-      color: rgba(255, 255, 255, 0.88);
+      color: #dce6f4;
       font-size: 0.95rem;
       line-height: 1.5;
     }
@@ -716,8 +1036,8 @@ html[data-theme="dark"] .btn.btn-outline-dark {
 
 html[data-theme="dark"] .research-project .rp-hero {
   background-color: #12284a;
-  background-image: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 28px),
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 28px), linear-gradient(135deg, #0e1f3a 0%, #1a3f72 100%);
+  background-image: repeating-linear-gradient(0deg, rgba(198, 218, 244, 0.06) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(90deg, rgba(198, 218, 244, 0.06) 0 1px, transparent 1px 28px), linear-gradient(135deg, #0e1f3a 0%, #1a3f72 100%);
 }
 
 // Research list: each project card opens its page

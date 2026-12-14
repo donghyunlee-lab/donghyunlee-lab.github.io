@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📜 [Paper] Edge-Case-Based AI Reliability Validation published in Scientific Reports (IF=4.9, Top 14.6%, with KTL)
+title: Edge-Case-Based AI Reliability Validation published in Scientific Reports (IF=4.9, Top 14.6%, with KTL)
 date: 2026-08-12 00:00:00
 inline: false
+category: Paper
 ---
 
 🎉 Our paper, "Uncovering reliability blind spots in transportation AI: An edge-case-based validation approach for transportation systems," has been published in **Scientific Reports** (Nature Portfolio, SCIE, IF = 4.9, JCR Top 14.6%).

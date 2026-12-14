@@ -1,9 +1,11 @@
 ---
 layout: post
-title: 🎓 [Conference] Attending the 2026 IEIE Summer Annual Conference
+title: Attending the 2026 IEIE Summer Annual Conference
 date: 2026-06-27 09:00:00
 img: assets/img/posts/post_2026_06_27.jpg
 inline: false
+category: Conference
+img_pos: "50% 22%"
 ---
 
 Our group attended the **2026 Summer Annual Conference of the Institute of Electronics and Information Engineers (IEIE)**. **Hyeongseo Jeon** (M.S. student) and **Prof. Donghyun Lee** participated together.

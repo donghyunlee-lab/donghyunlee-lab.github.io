@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 🎉 [Grant] Selected for NRF Outstanding Young Scientist Grant
+title: Selected for NRF Outstanding Young Scientist Grant
 date: 2026-03-25 09:00:00
 inline: false
+category: Grant
 ---
 
 Our lab has been selected for the **National Research Foundation of Korea (NRF) Outstanding Young Scientist Grant**! 🎊

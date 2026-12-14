@@ -1,8 +1,9 @@
 ---
 layout: post
-title: 📢 [News] Prof. Donghyun Lee Appointed to ITPR Editorial Board
+title: Prof. Donghyun Lee Appointed to ITPR Editorial Board
 date: 2026-01-05 09:00:00
 inline: false
+category: News
 ---
 
 We are proud to announce that **Professor Donghyun Lee** has been appointed as an **Editorial Board Member** for the **International Telecommunications Policy Review (ITPR)**.

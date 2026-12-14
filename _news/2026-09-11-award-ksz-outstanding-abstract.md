@@ -1,9 +1,10 @@
 ---
 layout: post
-title: 🏆 [Award] Outstanding Abstract Award at the 2026 KSZ Fall Meeting
+title: Outstanding Abstract Award at the 2026 KSZ Fall Meeting
 date: 2026-09-11 00:00:00
 img: assets/img/posts/post_2026-09-11-award.jpg
 inline: false
+category: Award
 ---
 
 Our lab received the **Outstanding Abstract Award** at the **20th-anniversary 2026 Fall Meeting of the Korean Society for Zoonoses (KSZ)**, held on September 10–11 in Busan and co-hosted by the Animal and Plant Quarantine Agency.
