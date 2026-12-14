@@ -14,33 +14,32 @@ announcements:
 
 <div class="home-hero">
   <div class="home-intro">
-    <p>Welcome to the <strong>Donghyun Lee AI Group</strong>. Established in 2017, we are based at Hankuk University of Foreign Studies (HUFS) in Seoul.</p>
     <p class="lead mission">We help people and institutions trust AI forecasts and simulated respondents exactly as much as they deserve.</p>
-    <p class="mb-0">AI now forecasts algal blooms and disease outbreaks, and language models answer surveys in place of people. Some answers are right, some are wrong, and users often cannot tell which.</p>
+    <p class="mb-0">Founded in 2017 at Hankuk University of Foreign Studies (HUFS) in Seoul, the <strong>Donghyun Lee AI Group</strong> studies AI that forecasts algal blooms and disease outbreaks and language models that answer surveys in place of people — where users often cannot tell which outputs to trust.</p>
   </div>
   <div class="home-portrait">
-    {% include figure.liquid loading="eager" path="assets/img/portrait.jpg" class="img-fluid z-depth-1 rounded" alt="Donghyun Lee" cache_bust=true %}
+    {% include figure.liquid loading="eager" path="assets/img/portrait.jpg" class="img-fluid rounded" alt="Donghyun Lee" cache_bust=true %}
   </div>
   <ol class="pillars" role="list">
     <li>
       <span class="pillar-num" aria-hidden="true">1</span>
       <div>
         <h2 class="pillar-name">Reliability</h2> <span class="pillar-sub">Check forecasts against real outcomes</span>
-        <p>We test models on new places and years, and find when to hold back.</p>
+        <p>We test models on new places and years, and find when to hold back — in <a href="{{ '/research/algal-bloom/' | relative_url }}">algal bloom</a> and <a href="{{ '/research/disaster-response/' | relative_url }}">disaster forecasting</a>.</p>
       </div>
     </li>
     <li>
       <span class="pillar-num" aria-hidden="true">2</span>
       <div>
         <h2 class="pillar-name">Trust</h2> <span class="pillar-sub">How people and agencies respond</span>
-        <p>An algal bloom warning helps only if the water plant acts on it.</p>
+        <p>An algal bloom warning helps only if the water plant acts on it — we build <a href="{{ '/research/' | relative_url }}#code">audit benchmarks</a> for human and agency decisions.</p>
       </div>
     </li>
     <li>
       <span class="pillar-num" aria-hidden="true">3</span>
       <div>
         <h2 class="pillar-name">Calibration</h2> <span class="pillar-sub">Trust should match performance</span>
-        <p>Our dashboard <a href="https://hpai.kr">hpai.kr</a> shows how sure each avian influenza forecast is.</p>
+        <p>Our live dashboard <a href="https://hpai.kr">hpai.kr</a> communicates forecast uncertainty for <a href="{{ '/research/wild-bird-avian-influenza/' | relative_url }}">avian influenza</a>.</p>
       </div>
     </li>
   </ol>

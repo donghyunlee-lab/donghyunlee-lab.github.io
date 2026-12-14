@@ -1,14 +1,27 @@
 {% if site.bib_search %}
   <script src="{{ '/assets/js/bibsearch.js' | relative_url | bust_file_cache }}" type="module"></script>
-  <div class="bib-filters-wrap">
-    <div class="bib-filters" role="group" aria-label="Filter publications by topic">
-      <button type="button" class="bib-chip active" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" class="bib-chip" data-filter="env" aria-pressed="false">Environmental &amp; Disaster</button>
-      <button type="button" class="bib-chip" data-filter="disease" aria-pressed="false">Infectious Disease</button>
-      <button type="button" class="bib-chip" data-filter="trust" aria-pressed="false">LLM &amp; Trust</button>
-      <button type="button" class="bib-chip" data-filter="code" aria-pressed="false">Code Available</button>
+  <div class="bib-controls">
+    <div class="bib-filters-wrap">
+      <div class="bib-filters" role="group" aria-label="Filter publications by topic">
+        <button type="button" class="bib-chip active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="bib-chip" data-filter="env" aria-pressed="false">Environmental &amp; Disaster</button>
+        <button type="button" class="bib-chip" data-filter="disease" aria-pressed="false">Infectious Disease</button>
+        <button type="button" class="bib-chip" data-filter="trust" aria-pressed="false">LLM &amp; Trust</button>
+        <button type="button" class="bib-chip" data-filter="code" aria-pressed="false">Code Available</button>
+      </div>
+      <span id="bib-count" class="bib-count text-muted small" aria-live="polite"></span>
     </div>
-    <span id="bib-count" class="bib-count text-muted small" aria-live="polite"></span>
+    <div class="bib-search-wrap">
+      <i class="ti ti-search bib-search-icon" aria-hidden="true"></i>
+      <input
+        type="text"
+        id="bibsearch"
+        spellcheck="false"
+        autocomplete="off"
+        class="search bibsearch-form-input"
+        placeholder="Search title, author, journal, or year…"
+        aria-label="Filter publications"
+      >
+    </div>
   </div>
-  <input type="text" id="bibsearch" spellcheck="false" autocomplete="off" class="search bibsearch-form-input" placeholder="Type to filter" aria-label="Filter publications">
 {% endif %}

@@ -14,12 +14,26 @@
         {% else %}
           {% assign news_limit = news_size %}
         {% endif %}
+        {% assign current_year = '' %}
         {% for item in news limit: news_limit %}
+          {% unless include.limit %}
+            {% assign item_year = item.date | date: '%Y' %}
+            {% if item_year != current_year %}
+              {% assign current_year = item_year %}
+              <tr class="news-year-row">
+                <th colspan="2" scope="colgroup">{{ item_year }}</th>
+              </tr>
+            {% endif %}
+          {% endunless %}
           <tr>
             <th scope="row" style="width: 20%">{{ item.date | date: '%b %d, %Y' }}</th>
             <td>
               {% if item.category %}
-                <span class="badge lab-tag news-cat">{{ item.category }}</span>
+                {% assign is_highlight_cat = false %}
+                {% if item.category == 'Paper' or item.category == 'Grant' or item.category == 'Award' %}
+                  {% assign is_highlight_cat = true %}
+                {% endif %}
+                <span class="badge lab-tag news-cat{% if is_highlight_cat %} news-cat-highlight{% endif %}">{{ item.category }}</span>
               {% endif %}
               {% if item.inline %}
                 {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}

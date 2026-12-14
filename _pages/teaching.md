@@ -2,45 +2,31 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: Online and university courses taught by Prof. Donghyun Lee.
+description: University courses at HUFS, browser-graded Python practice, open KOCW lectures, and prior teaching archive.
 nav: true
 nav_order: 6
 ---
 
-## Practice Site {#practice-site}
+<nav class="page-jump-nav" aria-label="Teaching sections">
+  <a href="#hufs-courses">HUFS Courses</a>
+  <a href="#practice-site">Practice Site</a>
+  <a href="#online-courses">Online Courses (KOCW)</a>
+  <a href="#previous-institution">TUK Archive (2017–2024)</a>
+</nav>
 
----
+## Current &amp; Recent Courses — HUFS (2025 – Present) {#hufs-courses}
 
-- **[Python Coding Tests](https://donghyunlee.kr/practice/en/)** <span class="badge lab-tag ml-1">Browser-Graded</span>
-  Python coding test problems you solve in the browser, with nothing to install. You complete one function, and it is graded on the visible examples and on hidden tests. There is a new problem each day and a timed mock exam. No sign-up: your code and progress stay in your browser.
+Hankuk University of Foreign Studies, Seoul, South Korea.
 
-<br>
+### 2026 Fall
 
-## Online Courses (KOCW)
-
----
-
-- **[Python Programming](http://kocw.net/home/cview.do?cid=3aeee0aa8ad8e840)** <span class="badge lab-tag ml-1">KOCW</span>
-  Python fundamentals for data analysis: variables, operators, conditionals, loops, functions, NumPy, and Pandas.
-- **[Python Programming 2](http://www.kocw.net/home/search/kemView.do?kemId=1368521)** <span class="badge lab-tag ml-1">KOCW</span>
-  Object-oriented programming and core Python concepts.
-- **[R Programming (Big Data Analysis)](http://www.kocw.net/home/search/kemView.do?kemId=1335286)** <span class="badge lab-tag ml-1">KOCW</span>
-  R for data analysis: preprocessing, visualization, descriptive statistics, and regression.
-- **[JAVA Programming (Fundamentals of Programming)](http://www.kocw.net/home/search/kemView.do?kemId=1351017)** <span class="badge lab-tag ml-1">KOCW</span>
-  Core programming concepts in Java, with an introduction to object-oriented programming.
-
-<br>
-
-## University Courses
-
----
-
-### Hankuk University of Foreign Studies, Seoul, South Korea (2025 – Present)
-
-#### 2026 Fall
-
-- **[M04103201] Fundamentals of Social Data Programming**
-  An introduction to Python for students with no programming background. Beyond syntax, the course trains students to read, question, and repair AI-generated code — the literacy that matters most once a model writes the first draft.
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <span class="teaching-course-code">M04103201</span>
+    <h4 class="teaching-course-title">Fundamentals of Social Data Programming</h4>
+  </div>
+  <p class="teaching-course-desc">An introduction to Python for students with no programming background. Beyond syntax, the course trains students to read, question, and repair AI-generated code — the literacy that matters most once a model writes the first draft.</p>
+</div>
 
 {% details Course Details %}
 
@@ -59,11 +45,21 @@ nav_order: 6
 
 {% enddetails %}
 
-- **[M04112201] [Technology Development Research Project](/teaching/tech-development-project/)**
-  A studio course in which each student defines a problem, builds a working service with a coding agent (Claude Code), verifies it, and deploys it. There are no exams: the semester produces a personal homepage and one deployed project, and every student is assessed on whether they can read, run, and explain the changes the agent proposes.
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <span class="teaching-course-code">M04112201</span>
+    <h4 class="teaching-course-title"><a href="{{ '/teaching/tech-development-project/' | relative_url }}">Technology Development Research Project</a></h4>
+  </div>
+  <p class="teaching-course-desc">A studio course in which each student defines a problem, builds a working service with a coding agent (Claude Code), verifies it, and deploys it. There are no exams: the semester produces a personal homepage and one deployed project, and every student is assessed on whether they can read, run, and explain the changes the agent proposes.</p>
+</div>
 
-- **[M04111101] Industrial Data Visualization**
-  Select the chart that fits the analytical goal — comparison, trend, distribution, or relationship — and turn an AI-generated draft into a defensible visualization. Students build static charts with Matplotlib and Seaborn, interactive charts with Plotly, and integrate them into a deployed Streamlit dashboard.
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <span class="teaching-course-code">M04111101</span>
+    <h4 class="teaching-course-title">Industrial Data Visualization</h4>
+  </div>
+  <p class="teaching-course-desc">Select the chart that fits the analytical goal — comparison, trend, distribution, or relationship — and turn an AI-generated draft into a defensible visualization. Students build static charts with Matplotlib and Seaborn, interactive charts with Plotly, and integrate them into a deployed Streamlit dashboard.</p>
+</div>
 
 {% details Course Details %}
 
@@ -83,12 +79,15 @@ nav_order: 6
 
 {% enddetails %}
 
----
+### 2026 Spring
 
-#### 2026 Spring
-
-- **[M04107101] Object-Oriented Programming**
-  Learn the principles and practical applications of Object-Oriented Programming (OOP) — a core paradigm of modern software engineering — through Python. This course cultivates object-oriented design skills for social science data modeling.
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <span class="teaching-course-code">M04107101</span>
+    <h4 class="teaching-course-title">Object-Oriented Programming</h4>
+  </div>
+  <p class="teaching-course-desc">Learn the principles and practical applications of Object-Oriented Programming (OOP) — a core paradigm of modern software engineering — through Python. This course cultivates object-oriented design skills for social science data modeling.</p>
+</div>
 
 {% details Course Details %}
 
@@ -107,8 +106,13 @@ nav_order: 6
 
 {% enddetails %}
 
-- **[M04114101] Deep Learning and Applications**
-  Study the theory and practice of artificial neural networks — from individual neurons to modern deep learning architectures (CNN, LSTM, etc.). Implement core mechanisms from scratch with NumPy to understand the mathematical principles, then build practical models with PyTorch for data analysis.
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <span class="teaching-course-code">M04114101</span>
+    <h4 class="teaching-course-title">Deep Learning and Applications</h4>
+  </div>
+  <p class="teaching-course-desc">Study the theory and practice of artificial neural networks — from individual neurons to modern deep learning architectures (CNN, LSTM, etc.). Implement core mechanisms from scratch with NumPy to understand the mathematical principles, then build practical models with PyTorch for data analysis.</p>
+</div>
 
 {% details Course Details %}
 
@@ -127,22 +131,80 @@ nav_order: 6
 
 {% enddetails %}
 
----
+### 2025 Fall
 
-#### 2025 Fall
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <span class="teaching-course-code">M04103201</span>
+    <h4 class="teaching-course-title">Fundamentals of Social Data Programming</h4>
+  </div>
+  <p class="teaching-course-desc">This course covers the fundamental concepts of programming using Python. Students learn Python data types, operators, conditionals, loops, functions, and classes, and understand Pythonic code, modules, packages, and exception handling.</p>
+</div>
 
-- **[M04103201] Fundamentals of Social Data Programming**
-  This course covers the fundamental concepts of programming using Python. Students will learn to use Python data types, operators, conditionals, loops, functions, and classes, and understand Pythonic code, modules, packages, and exception handling.
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <span class="teaching-course-code">M04112101</span>
+    <h4 class="teaching-course-title">Understanding Technology Development Research</h4>
+  </div>
+  <p class="teaching-course-desc">Understand technology management and the high-tech industry. Learn methodologies for technology development based on consumer preference and market analysis, and study factors in the commercialization process of new technologies.</p>
+</div>
 
-- **[M04112101] Understanding Technology Development Research**
-  Understand technology management and the high-tech industry. Learn methodologies for technology development based on consumer preference and market analysis. Study factors to consider in the commercialization process of new technologies.
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <span class="teaching-course-code">M04111101</span>
+    <h4 class="teaching-course-title">Industrial Data Visualization</h4>
+  </div>
+  <p class="teaching-course-desc">Learn data preprocessing using Python, focusing on NumPy and Pandas libraries, and visualize data effectively with Matplotlib.</p>
+</div>
 
-- **[M04111101] Industrial Data Visualization**
-  Learn data preprocessing using Python, focusing on Numpy and Pandas libraries. Learn how to appropriately visualize various data using libraries like Matplotlib.
+## Practice Site {#practice-site}
 
----
+<div class="lab-contact-box teaching-feature-card">
+  <div class="teaching-course-head mb-2">
+    <h3 class="teaching-feature-title mb-0">Python Coding Practice</h3>
+    <span class="badge lab-tag">Browser-Graded</span>
+  </div>
+  <p class="mb-3">Python coding problems you solve in the browser, with nothing to install. You complete one function, and it is graded on visible examples and hidden tests — with a new problem each day and a timed mock exam. No sign-up: your code and progress stay in your browser.</p>
+  <a class="btn btn-sm btn-outline-primary" href="https://donghyunlee.kr/practice/en/">Open Practice Site →</a>
+</div>
 
-### Tech University of Korea, Siheung-si, South Korea (2017 – 2024)
+## Online Courses (KOCW) {#online-courses}
+
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <h4 class="teaching-course-title"><a href="http://kocw.net/home/cview.do?cid=3aeee0aa8ad8e840">Python Programming</a></h4>
+    <span class="badge lab-tag">KOCW</span>
+  </div>
+  <p class="teaching-course-desc">Python fundamentals for data analysis: variables, operators, conditionals, loops, functions, NumPy, and Pandas.</p>
+</div>
+
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <h4 class="teaching-course-title"><a href="http://www.kocw.net/home/search/kemView.do?kemId=1368521">Python Programming 2</a></h4>
+    <span class="badge lab-tag">KOCW</span>
+  </div>
+  <p class="teaching-course-desc">Object-oriented programming and core Python concepts.</p>
+</div>
+
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <h4 class="teaching-course-title"><a href="http://www.kocw.net/home/search/kemView.do?kemId=1335286">R Programming (Big Data Analysis)</a></h4>
+    <span class="badge lab-tag">KOCW</span>
+  </div>
+  <p class="teaching-course-desc">R for data analysis: preprocessing, visualization, descriptive statistics, and regression.</p>
+</div>
+
+<div class="teaching-course">
+  <div class="teaching-course-head">
+    <h4 class="teaching-course-title"><a href="http://www.kocw.net/home/search/kemView.do?kemId=1351017">JAVA Programming (Fundamentals of Programming)</a></h4>
+    <span class="badge lab-tag">KOCW</span>
+  </div>
+  <p class="teaching-course-desc">Core programming concepts in Java, with an introduction to object-oriented programming.</p>
+</div>
+
+## Previous Institution — Tech University of Korea (2017 – 2024) {#previous-institution}
+
+Siheung-si, South Korea.
 
 <div class="teaching-summary-wrap">
   <table class="teaching-summary-table">
@@ -198,173 +260,124 @@ nav_order: 6
 
 #### 2024 Spring
 
-- **[AEB43017] Big Data Analysis**
-  R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
-- **[AEB13018] Fundamentals of Programming**
-  Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
-- **[AEB44011] Management Capstone Design 1**
-  Performing graduate research using research methodologies.
+- **[AEB43017] Big Data Analysis**<br>R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
+- **[AEB13018] Fundamentals of Programming**<br>Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
+- **[AEB44011] Management Capstone Design 1**<br>Performing graduate research using research methodologies.
 
 ---
 
 #### 2023 Fall
 
-- **[AEB21022] Programming and Data Analysis**
-  Basic programming with Python, covering object-oriented concepts such as classes, modules, and packages and introduction to data preprocessing.
+- **[AEB21022] Programming and Data Analysis**<br>Basic programming with Python, covering object-oriented concepts such as classes, modules, and packages and introduction to data preprocessing.
 
 ---
 
 #### 2023 Spring
 
-- **[AEB43017] Big Data Analysis**
-  R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
-- **[AEB13018] Fundamentals of Programming**
-  Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
-- **[AEB44011] Management Capstone Design 1**
-  Performing graduate research using research methodologies.
+- **[AEB43017] Big Data Analysis**<br>R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
+- **[AEB13018] Fundamentals of Programming**<br>Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
+- **[AEB44011] Management Capstone Design 1**<br>Performing graduate research using research methodologies.
 
 ---
 
 #### 2022 Fall
 
-- **[AEB21022] Programming and Data Analysis**
-  Basic programming with Python, covering object-oriented concepts such as classes, modules, and packages and introduction to data preprocessing.
-- **[AEB34013] Management Capstone Design 2**
-  Graduate research using advanced research methodologies.
-- **[AEB34002] Management Capstone Design Planning**
-  Exploration of graduation research topics and foundational research methodologies.
+- **[AEB21022] Programming and Data Analysis**<br>Basic programming with Python, covering object-oriented concepts such as classes, modules, and packages and introduction to data preprocessing.
+- **[AEB34013] Management Capstone Design 2**<br>Graduate research using advanced research methodologies.
+- **[AEB34002] Management Capstone Design Planning**<br>Exploration of graduation research topics and foundational research methodologies.
 
 ---
 
 #### 2022 Spring
 
-- **[AEB43017] Big Data Analysis**
-  R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
-- **[AEB13018] Fundamentals of Programming**
-  Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
-- **[AEB44011] Management Capstone Design 1**
-  Performing graduate research using research methodologies.
+- **[AEB43017] Big Data Analysis**<br>R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
+- **[AEB13018] Fundamentals of Programming**<br>Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
+- **[AEB44011] Management Capstone Design 1**<br>Performing graduate research using research methodologies.
 
 ---
 
 #### 2021 Fall
 
-- **[AEB21022] Programming and Data Analysis**
-  Basic programming with Python, covering object-oriented concepts such as classes, modules, and packages and introduction to data preprocessing.
-- **[AEB33017] Advanced IT Service Techniques**
-  Deep learning and machine learning concepts with practical Python applications.
-- **[AEB34013] Management Capstone Design 2**
-  Graduate research using advanced research methodologies.
-- **[AEB34002] Management Capstone Design Planning**
-  Exploration of graduation research topics and foundational research methodologies.
+- **[AEB21022] Programming and Data Analysis**<br>Basic programming with Python, covering object-oriented concepts such as classes, modules, and packages and introduction to data preprocessing.
+- **[AEB33017] Advanced IT Service Techniques**<br>Deep learning and machine learning concepts with practical Python applications.
+- **[AEB34013] Management Capstone Design 2**<br>Graduate research using advanced research methodologies.
+- **[AEB34002] Management Capstone Design Planning**<br>Exploration of graduation research topics and foundational research methodologies.
 
 ---
 
 #### 2021 Spring
 
-- **[AEB43017] Big Data Analysis**
-  R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
-- **[AEB13018] Fundamentals of Programming**
-  Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
-- **[AEB44011] Management Capstone Design 1**
-  Performing graduate research using research methodologies.
+- **[AEB43017] Big Data Analysis**<br>R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
+- **[AEB13018] Fundamentals of Programming**<br>Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
+- **[AEB44011] Management Capstone Design 1**<br>Performing graduate research using research methodologies.
 
 ---
 
 #### 2020 Fall
 
-- **[AEB33017] Advanced IT Service Techniques**
-  Deep learning and machine learning concepts with practical Python applications.
-- **[AEB34013] Management Capstone Design 2**
-  Graduate research using advanced research methodologies.
-- **[AEB34002] Management Capstone Design Planning**
-  Exploration of graduation research topics and foundational research methodologies.
+- **[AEB33017] Advanced IT Service Techniques**<br>Deep learning and machine learning concepts with practical Python applications.
+- **[AEB34013] Management Capstone Design 2**<br>Graduate research using advanced research methodologies.
+- **[AEB34002] Management Capstone Design Planning**<br>Exploration of graduation research topics and foundational research methodologies.
 
 ---
 
 #### 2020 Spring
 
-- **[AEB43017] Big Data Analysis**
-  R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
-- **[AEB13018] Fundamentals of Programming**
-  Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
-- **[AEB44011] Management Capstone Design 1**
-  Performing graduate research using research methodologies.
+- **[AEB43017] Big Data Analysis**<br>R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
+- **[AEB13018] Fundamentals of Programming**<br>Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
+- **[AEB44011] Management Capstone Design 1**<br>Performing graduate research using research methodologies.
 
 ---
 
 #### 2019 Fall
 
-- **[AEB33017] Advanced IT Service Techniques**
-  Deep learning and machine learning concepts with practical Python applications.
-- **[AEB23017] Understanding Programming**
-  Basics of programming and data analysis using R.
-- **[AEB34013] Management Capstone Design 2**
-  Graduate research using advanced research methodologies.
-- **[AEB34002] Management Capstone Design Planning**
-  Exploration of graduation research topics and foundational research methodologies.
-- **[BIM61019] Graduate Course: Information Strategy and Management Innovation**
-  Theories of MIS, focusing on big data, AI, and other emerging technologies.
+- **[AEB33017] Advanced IT Service Techniques**<br>Deep learning and machine learning concepts with practical Python applications.
+- **[AEB23017] Understanding Programming**<br>Basics of programming and data analysis using R.
+- **[AEB34013] Management Capstone Design 2**<br>Graduate research using advanced research methodologies.
+- **[AEB34002] Management Capstone Design Planning**<br>Exploration of graduation research topics and foundational research methodologies.
+- **[BIM61019] Graduate Course: Information Strategy and Management Innovation**<br>Theories of MIS, focusing on big data, AI, and other emerging technologies.
 
 ---
 
 #### 2019 Spring
 
-- **[AEB43017] Big Data Analysis**
-  R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
-- **[AEB13018] Fundamentals of Programming**
-  Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
-- **[AEB44011] Management Capstone Design 1**
-  Performing graduate research using research methodologies.
+- **[AEB43017] Big Data Analysis**<br>R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
+- **[AEB13018] Fundamentals of Programming**<br>Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
+- **[AEB44011] Management Capstone Design 1**<br>Performing graduate research using research methodologies.
 
 ---
 
 #### 2018 Fall
 
-- **[AEB33017] Advanced IT Service Techniques**
-  Deep learning and machine learning concepts with practical Python applications.
-- **[AEB23017] Understanding Programming**
-  Basics of programming and data analysis using R.
-- **[AEB34013] Management Capstone Design 2**
-  Graduate research using advanced research methodologies.
-- **[AEB34002] Management Capstone Design Planning**
-  Exploration of graduation research topics and foundational research methodologies.
-- **[BIM60001] Graduate Course: New Technology Management**
-  Core concepts of technology management and innovation theories.
+- **[AEB33017] Advanced IT Service Techniques**<br>Deep learning and machine learning concepts with practical Python applications.
+- **[AEB23017] Understanding Programming**<br>Basics of programming and data analysis using R.
+- **[AEB34013] Management Capstone Design 2**<br>Graduate research using advanced research methodologies.
+- **[AEB34002] Management Capstone Design Planning**<br>Exploration of graduation research topics and foundational research methodologies.
+- **[BIM60001] Graduate Course: New Technology Management**<br>Core concepts of technology management and innovation theories.
 
 ---
 
 #### 2018 Spring
 
-- **[AEB43017] Big Data Analysis**
-  R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
-- **[AEB13018] Fundamentals of Programming**
-  Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
-- **[AEB44011] Management Capstone Design 1**
-  Performing graduate research using research methodologies.
+- **[AEB43017] Big Data Analysis**<br>R programming and statistics. Covers fundamental concepts of data, regression analysis, basic programming, data preprocessing, and visualization using R.
+- **[AEB13018] Fundamentals of Programming**<br>Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
+- **[AEB44011] Management Capstone Design 1**<br>Performing graduate research using research methodologies.
 
 ---
 
 #### 2017 Fall
 
-- **[AEB33017] Advanced IT Service Techniques**
-  Deep learning and machine learning concepts with practical Python applications.
-- **[AEB23017] Understanding Programming**
-  Basics of programming and data analysis using R.
-- **[AEB34013] Management Capstone Design 2**
-  Graduate research using advanced research methodologies.
-- **[AEB34002] Management Capstone Design Planning**
-  Exploration of graduation research topics and foundational research methodologies.
-- **[BIM61019] Graduate Course: Information Strategy and Management Innovation**
-  Theories of MIS, focusing on big data, AI, and other emerging technologies.
+- **[AEB33017] Advanced IT Service Techniques**<br>Deep learning and machine learning concepts with practical Python applications.
+- **[AEB23017] Understanding Programming**<br>Basics of programming and data analysis using R.
+- **[AEB34013] Management Capstone Design 2**<br>Graduate research using advanced research methodologies.
+- **[AEB34002] Management Capstone Design Planning**<br>Exploration of graduation research topics and foundational research methodologies.
+- **[BIM61019] Graduate Course: Information Strategy and Management Innovation**<br>Theories of MIS, focusing on big data, AI, and other emerging technologies.
 
 ---
 
 #### 2017 Spring
 
-- **[AEB13018] Fundamentals of Programming**
-  Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
-- **[AEB33013] Corporate Data Analysis**
-  Empirical analysis of corporate data using R and statistical methods.
+- **[AEB13018] Fundamentals of Programming**<br>Basic programming with JAVA, focusing on fundamental programming concepts and techniques.
+- **[AEB33013] Corporate Data Analysis**<br>Empirical analysis of corporate data using R and statistical methods.
 
 </details>

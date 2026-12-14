@@ -7,6 +7,10 @@ nav: true
 nav_order: 5
 ---
 
+<nav class="page-jump-nav" aria-label="News sections">
+  <a href="#photos">Jump to Photos ↓</a>
+</nav>
+
 {% include news.liquid %}
 
 {% comment %} Photos: standalone photos from \_data/gallery.yml, then photos from news posts that have an `img:` field. This section replaced the old Gallery page (/gallery/ now redirects here). {% endcomment %}
