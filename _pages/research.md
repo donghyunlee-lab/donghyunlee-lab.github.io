@@ -139,6 +139,10 @@ nav_order: 3
       GIS shapefiles for Figure 1 are obtained from their providers.
     </p>
 
+    <a href="https://doi.org/10.1016/j.ecoinf.2026.104185"
+       class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener">
+      <i class="fas fa-file-alt mr-1" aria-hidden="true"></i> Paper
+    </a>
     <a href="https://github.com/donghyunlee-lab/chla-hybrid-forecast"
        class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener">
       <i class="fab fa-github mr-1" aria-hidden="true"></i> View on GitHub

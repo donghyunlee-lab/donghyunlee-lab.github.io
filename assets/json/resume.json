@@ -214,9 +214,9 @@
   "publications": [
     {
       "name": "Hard constraints make an accurate hybrid chlorophyll-a forecast interpretable: A process equation with an xLSTM correction",
-      "publisher": "Ecological Informatics, in press (accepted Nov. 26, 2026)",
+      "publisher": "Ecological Informatics, 101, 104185",
       "releaseDate": "2026",
-      "url": "",
+      "url": "https://doi.org/10.1016/j.ecoinf.2026.104185",
       "summary": "D. Lee* (2026)."
     },
     {
