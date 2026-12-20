@@ -217,7 +217,7 @@ html[data-theme="dark"] .gallery-card .gallery-img-contain {
   background-color: #25282e;
 }
 
-// Members: clean border framing on the top group visual
+// Members & Alumni: clean hairline framing on group visuals
 .members-group-intro {
   .members-group-photo {
     border: 1px solid var(--global-divider-color);
@@ -229,6 +229,11 @@ html[data-theme="dark"] .gallery-card .gallery-img-contain {
     font-size: 0.875rem;
     margin-top: 0.6rem;
   }
+}
+
+.alumni-group-photo {
+  border: 1px solid var(--global-divider-color);
+  box-shadow: none !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

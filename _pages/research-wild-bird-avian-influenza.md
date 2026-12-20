@@ -35,3 +35,11 @@ nav: false
     <span class="rp-phase-meta">Co‑Investigator</span>
   </li>
 </ol>
+
+<h2 class="h4 mt-4">Live dashboard</h2>
+<p>
+  Building on this research, the group operates the public
+  <a href="https://hpai.kr" target="_blank" rel="noopener">HPAI Dashboard (hpai.kr)</a>,
+  which tracks highly pathogenic avian influenza detections and provides seasonal wild-bird
+  forecasts for South Korea (see <a href="{{ '/research/#dashboard' | relative_url }}">Dashboard details</a>).
+</p>

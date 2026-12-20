@@ -1,6 +1,8 @@
 ---
 layout: page
 title: People
+permalink: /people/
+redirect: /members/
 nav: true
 nav_order: 2
 dropdown: true
@@ -14,3 +16,5 @@ children:
   - title: Alumni
     permalink: /alumni/
 ---
+
+This page redirects to [Members]({{ '/members/' | relative_url }}).

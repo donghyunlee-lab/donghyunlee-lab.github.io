@@ -9,6 +9,8 @@ period: Apr 2026 – Dec 2033
 funder: Institute of Information &amp; Communications Technology Planning &amp; Evaluation (IITP), Digital Columbus Project
 role: Principal Investigator, lead institution
 nav: false
+related_publications: true
+references_heading: Published papers
 ---
 
 <p class="rp-lead">
@@ -36,6 +38,11 @@ nav: false
 
 <h2 class="h4 mt-4">Outputs so far</h2>
 <p>
-  Code: <a href="{{ '/research/#code' | relative_url }}">ACES, an adaptive conformal early-warning system</a>,
-  supported in part by this grant. Papers will be listed here once published.
+  Paper &amp; code: <a href="{{ '/research/#code' | relative_url }}">Hybrid Chlorophyll-a Forecast</a>
+  (<em>Ecological Informatics</em>, Vol. 101, 104185;
+  <a href="https://doi.org/10.1016/j.ecoinf.2026.104185" target="_blank" rel="noopener">DOI</a>)
+  and <a href="{{ '/research/#code' | relative_url }}">ACES, an adaptive conformal early-warning system</a>,
+  supported in part by this grant.
 </p>
+
+{% nocite lee2026hard %}

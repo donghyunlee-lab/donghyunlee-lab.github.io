@@ -75,8 +75,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     if (countEl) {
       const total = allItems.length;
-      countEl.textContent =
-        visibleCount === total ? `${total} publications` : `Showing ${visibleCount} of ${total} publications`;
+      countEl.textContent = visibleCount === total ? `${total} publications` : `Showing ${visibleCount} of ${total} publications`;
     }
   };
 

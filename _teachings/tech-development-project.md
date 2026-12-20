@@ -66,13 +66,12 @@ grading:
     item: Final project
     check: Final deployment, repository, verification log, retrospective
     weight: 40%
-
-showcase_note: Homepages and services from this course, shared with each student's permission. Students run their own sites, and any project comes down on request.
-showcase:
-  - title: Donghyun Lee AI Group
-    url: https://donghyunlee-lab.github.io/
-    summary: A sample card showing how student projects will appear here once students give permission.
-    example: true
+# Student project showcase: uncomment and add student-consented projects below when ready.
+# showcase_note: Homepages and services from this course, shared with each student's permission. Students run their own sites, and any project comes down on request.
+# showcase:
+#   - title: Project Title
+#     url: https://example.com/
+#     summary: Short project summary.
 ---
 
 ## What you will build
