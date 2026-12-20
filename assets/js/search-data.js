@@ -218,11 +218,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-10-23-paper-neurips-usersim-workshop/";
-            },},{id: "projects-ai-for-algal-bloom-forecasting",
-          title: 'AI for Algal Bloom Forecasting',
-          description: "Developing a Trustworthy AI model to predict harmful algal blooms (HABs).",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_algal_bloom/";
+            },},{id: "news-hard-constrained-hybrid-chlorophyll-a-forecasting-published-in-ecological-informatics-jcr-top-4-1",
+          title: 'Hard-Constrained Hybrid Chlorophyll-a Forecasting published in Ecological Informatics (JCR Top 4.1%)',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-12-18-paper-ecoinf-chla-hybrid/";
             },},{id: "teachings-technology-development-research-project",
           title: 'Technology Development Research Project',
           description: "Each student turns a problem they choose into a working service and learns to explain why it works. We build with Claude Code, in class, every week.",
