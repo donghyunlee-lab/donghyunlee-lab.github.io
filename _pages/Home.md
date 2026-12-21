@@ -3,7 +3,7 @@ layout: about
 title: Home
 permalink: /
 subtitle: <b>Trustworthy AI for High-Stakes Forecasting and Simulation</b><br>Social Science & AI at HUFS · Seoul, South Korea
-selected_papers: true
+selected_papers: false
 join_us: true
 social: true
 announcements:
