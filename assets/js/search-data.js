@@ -53,7 +53,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "Teaching",
-          description: "University courses at HUFS, browser-graded Python practice, open KOCW lectures, and prior teaching archive.",
+          description: "University courses at HUFS, browser-graded Python practice, and prior teaching archive.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
