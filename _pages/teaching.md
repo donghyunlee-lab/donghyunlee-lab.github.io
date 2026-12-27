@@ -2,7 +2,7 @@
 layout: page
 permalink: /teaching/
 title: Teaching
-description: University courses at HUFS, browser-graded Python practice, open KOCW lectures, and prior teaching archive.
+description: University courses at HUFS, browser-graded Python practice, and prior teaching archive.
 nav: true
 nav_order: 6
 ---
@@ -10,7 +10,6 @@ nav_order: 6
 <nav class="page-jump-nav" aria-label="Teaching sections">
   <a href="#hufs-courses">HUFS Courses</a>
   <a href="#practice-site">Practice Site</a>
-  <a href="#online-courses">Online Courses (KOCW)</a>
   <a href="#previous-institution">TUK Archive (2017–2024)</a>
 </nav>
 
@@ -166,40 +165,6 @@ Hankuk University of Foreign Studies, Seoul, South Korea.
   </div>
   <p class="mb-3">Python coding problems you solve in the browser, with nothing to install. You complete one function, and it is graded on visible examples and hidden tests — with a new problem each day and a timed mock exam. No sign-up: your code and progress stay in your browser.</p>
   <a class="btn btn-sm btn-outline-primary" href="https://donghyunlee.kr/practice/en/">Open Practice Site →</a>
-</div>
-
-## Online Courses (KOCW) {#online-courses}
-
-<div class="teaching-course">
-  <div class="teaching-course-head">
-    <h4 class="teaching-course-title"><a href="http://kocw.net/home/cview.do?cid=3aeee0aa8ad8e840">Python Programming</a></h4>
-    <span class="badge lab-tag">KOCW</span>
-  </div>
-  <p class="teaching-course-desc">Python fundamentals for data analysis: variables, operators, conditionals, loops, functions, NumPy, and Pandas.</p>
-</div>
-
-<div class="teaching-course">
-  <div class="teaching-course-head">
-    <h4 class="teaching-course-title"><a href="http://www.kocw.net/home/search/kemView.do?kemId=1368521">Python Programming 2</a></h4>
-    <span class="badge lab-tag">KOCW</span>
-  </div>
-  <p class="teaching-course-desc">Object-oriented programming and core Python concepts.</p>
-</div>
-
-<div class="teaching-course">
-  <div class="teaching-course-head">
-    <h4 class="teaching-course-title"><a href="http://www.kocw.net/home/search/kemView.do?kemId=1335286">R Programming (Big Data Analysis)</a></h4>
-    <span class="badge lab-tag">KOCW</span>
-  </div>
-  <p class="teaching-course-desc">R for data analysis: preprocessing, visualization, descriptive statistics, and regression.</p>
-</div>
-
-<div class="teaching-course">
-  <div class="teaching-course-head">
-    <h4 class="teaching-course-title"><a href="http://www.kocw.net/home/search/kemView.do?kemId=1351017">JAVA Programming (Fundamentals of Programming)</a></h4>
-    <span class="badge lab-tag">KOCW</span>
-  </div>
-  <p class="teaching-course-desc">Core programming concepts in Java, with an introduction to object-oriented programming.</p>
 </div>
 
 ## Previous Institution — Tech University of Korea (2017 – 2024) {#previous-institution}
